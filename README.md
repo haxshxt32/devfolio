@@ -1,6 +1,7 @@
 # Harshit - Developer Portfolio
 
 A responsive single-page portfolio website built with HTML5 and CSS3.
+made by me...HARSHIT
 
 ## Run Locally
 
