@@ -10,7 +10,7 @@ Open `index.html` in your browser.
 
 After GitHub Pages deployment:
 
-https://YOUR-USERNAME.github.io/devfolio/
+https://haxshxt32.github.io/devfolio/
 
 ## Technologies
 
